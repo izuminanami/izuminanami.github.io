@@ -38,6 +38,16 @@ const worksData = {
     ],
     lang: 'Swift', lib: 'SwiftUI, WidgetKit, AVFoundation', tool: 'Firebase(Firestore, Storage, Authentication), GitHub, Google AdMob',
     links: [{ url: 'https://apps.apple.com/us/app/wejet/id6751197779', img: 'images/appstore-badge.png', alt: 'Download on the App Store' }]
+  },
+  'hookcut': {
+    title: 'Hookcut', date: '2026/12/20 配信開始',
+    description: [
+      'NotionやSlack、生成AIなどへのAPI連携を、コードを書かずにiOSショートカットのアクションにできるアプリです。',
+      'トークンの設定やJSONの組み立てでつまずくことなく、テンプレートとフォームだけで連携を作れることを目指しました。',
+      '自前のサーバーを持たずiPhoneから各サービスへ直接通信し、トークンは端末のキーチェーンにのみ保存する設計にしています。'
+    ],
+    lang: 'Swift', lib: 'SwiftUI, App Intents, SwiftData, StoreKit', tool: 'GitHub, XcodeGen',
+    links: [{ url: 'https://apps.apple.com/jp/app/id6849534855', img: 'images/appstore-badge.png', alt: 'Download on the App Store' }]
   }
 };
 
